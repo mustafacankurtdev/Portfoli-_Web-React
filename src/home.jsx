@@ -1,12 +1,21 @@
 import React from 'react'
 
 function home() {
+    let upTitleWord = ["F","r","o","n","t","e","n","d"];
+    console.log(upTitleWord);
+
+    let UpTitle = document.querySelector(".upTitle");
+    console.log(UpTitle);
+
+   
+
+
     return (
         <section className='home-section'>
             <div className='home_container'>
                 <div className="home-title-row">
                     <div className="title-up-home">
-                        <h2>Frontend <span style={{ color: 'red' }}>Developer</span></h2>
+                        <h2 className='upTitle'>Frontend <span style={{ color: 'red' }}>Developer</span></h2>
                     </div>
                     <div className="title-middle-home">
                         <h3>Mustafa Can Kurt</h3>
